@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Simple Counter</string>
+    <string name="counter_title">Счётчик</string>
+    <string name="btn_increment">+1</string>
+    <string name="btn_decrement">-1</string>
+    <string name="btn_reset">Сброс</string>
+    <string name="action_ready">Нажмите кнопку</string>
+    <string name="action_increment">Увеличено на 1</string>
+    <string name="action_decrement">Уменьшено на 1</string>
+    <string name="action_reset">Сброшено в 0</string>
+</resources>
